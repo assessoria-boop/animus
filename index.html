@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Animus Vet – Hospital Veterinário 24h em Santo André</title>
+  <meta name="description" content="Hospital Veterinário 24 horas em Santo André. Consultas, cirurgias, internação, exames e farmácia. 5.0 no Google com 474 avaliações." />
+  <link rel="preload" as="image" href="logo.png" />
+  <link rel="preload" as="image" href="facahda.jpg" />
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PH4TGZR8');</script>
+  <!-- End Google Tag Manager -->
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --verde: #1B6B3C;
+      --verde-escuro: #145230;
+      --verde-suave: #edf5f0;
+      --dourado: #C9A84C;
+      --dourado-claro: #e8c97a;
+      --texto: #111;
+      --cinza: #6b7280;
+      --cinza-claro: #f4f4f5;
+      --borda: #e5e7eb;
+      --branco: #fff;
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+      color: var(--texto);
+      background: var(--branco);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── TOPO ── */
+    .topo {
+      background: var(--verde);
+      color: rgba(255,255,255,0.92);
+      text-align: center;
+      padding: 9px 20px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .topo-dot {
+      display: inline-block;
+      width: 7px; height: 7px;
+      background: #4ade80;
+      border-radius: 50%;
+      margin-right: 8px;
+      vertical-align: middle;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+
+    /* ── NAV ── */
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 48px;
+      border-bottom: 1px solid var(--borda);
+      background: var(--branco);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .nav-logo img {
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .nav-nome {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--verde);
+      letter-spacing: -0.3px;
+    }
+    .nav-badge {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--verde);
+      background: var(--verde-suave);
+      border-radius: 999px;
+      padding: 3px 10px;
+    }
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--verde);
+      color: white;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 10px 22px;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .nav-btn:hover { background: var(--verde-escuro); transform: translateY(-1px); }
+    .nav-btn svg { width: 16px; height: 16px; fill: white; }
+
+    /* ── HERO ── */
+    .hero {
+      padding: 80px 48px;
+      max-width: 700px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--verde);
+      background: var(--verde-suave);
+      border-radius: 999px;
+      padding: 5px 14px;
+      margin-bottom: 24px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .hero-logo {
+      width: 100px; height: 100px;
+      border-radius: 50%;
+      margin: 0 auto 24px;
+      display: block;
+      object-fit: cover;
+      box-shadow: 0 8px 28px rgba(27,107,60,0.25);
+    }
+    .hero h1 {
+      font-size: 52px;
+      font-weight: 900;
+      line-height: 1.08;
+      letter-spacing: -1.5px;
+      color: var(--texto);
+      margin-bottom: 16px;
+    }
+    .hero h1 span { color: var(--verde); }
+    .hero-sub {
+      font-size: 17px;
+      color: var(--cinza);
+      line-height: 1.65;
+      margin-bottom: 32px;
+    }
+    .hero-local {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--cinza-claro);
+      border-radius: 999px;
+      padding: 8px 18px;
+      font-size: 14px;
+      color: var(--cinza);
+      margin-bottom: 40px;
+      font-weight: 500;
+    }
+    .hero-local strong { color: var(--verde); }
+    .hero-btns {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn-wpp {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #22C55E;
+      color: white;
+      font-size: 16px;
+      font-weight: 700;
+      padding: 16px 32px;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: all 0.2s;
+      box-shadow: 0 4px 16px rgba(34,197,94,0.35);
+    }
+    .btn-wpp:hover { background: #16a34a; transform: translateY(-2px); }
+    .btn-wpp svg { width: 20px; height: 20px; fill: white; }
+    .btn-ligar {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--verde);
+      color: white;
+      font-size: 16px;
+      font-weight: 700;
+      padding: 16px 32px;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .btn-ligar:hover { background: var(--verde-escuro); transform: translateY(-2px); }
+
+    /* ── AVALIAÇÃO DESTAQUE ── */
+    .avaliacao-bar {
+      background: var(--verde);
+      padding: 28px 48px;
+      text-align: center;
+      color: white;
+    }
+    .avaliacao-bar-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+    .aval-item { text-align: center; }
+    .aval-num {
+      font-size: 36px;
+      font-weight: 900;
+      color: var(--dourado);
+      letter-spacing: -1px;
+      line-height: 1;
+    }
+    .aval-estrelas { color: var(--dourado); font-size: 18px; letter-spacing: 2px; }
+    .aval-label { font-size: 13px; color: rgba(255,255,255,0.8); margin-top: 4px; }
+    .aval-divider { width: 1px; height: 48px; background: rgba(255,255,255,0.2); }
+
+    /* ── STATS ── */
+    .stats {
+      border-bottom: 1px solid var(--borda);
+      padding: 28px 48px;
+    }
+    .stats-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .stat { text-align: center; }
+    .stat-num { font-size: 26px; font-weight: 900; color: var(--verde); letter-spacing: -1px; }
+    .stat-label { font-size: 12px; color: var(--cinza); margin-top: 2px; font-weight: 500; }
+
+    /* ── SEÇÕES ── */
+    .sec {
+      padding: 80px 48px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .sec-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--verde);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+    .sec-titulo {
+      font-size: 36px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+    .sec-titulo span { color: var(--verde); }
+    .sec-sub {
+      font-size: 16px;
+      color: var(--cinza);
+      max-width: 480px;
+      line-height: 1.65;
+      margin-bottom: 48px;
+    }
+
+    /* ── SERVIÇOS ── */
+    .servicos-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .servico-card {
+      background: var(--cinza-claro);
+      border-radius: 20px;
+      padding: 28px 24px;
+      transition: all 0.2s;
+      border: 1.5px solid transparent;
+    }
+    .servico-card:hover { background: var(--verde-suave); border-color: #b6d9c4; transform: translateY(-3px); }
+    .servico-icone {
+      width: 48px; height: 48px;
+      background: var(--verde-suave);
+      border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 16px;
+    }
+    .servico-icone svg { width: 24px; height: 24px; stroke: var(--verde); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .servico-card h3 { font-size: 15px; font-weight: 700; line-height: 1.4; margin-bottom: 6px; }
+    .servico-card p { font-size: 13px; color: var(--cinza); line-height: 1.5; }
+
+    /* ── POR QUE ── */
+    .sec-porque {
+      background: var(--verde-suave);
+      padding: 1px 0;
+    }
+    .sec-porque-inner {
+      padding: 80px 48px;
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+    .motivos { display: flex; flex-direction: column; gap: 8px; }
+    .motivo {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 20px;
+      border-radius: 16px;
+      background: white;
+      border: 1px solid var(--borda);
+      transition: all 0.2s;
+    }
+    .motivo:hover { border-color: #b6d9c4; box-shadow: 0 4px 12px rgba(27,107,60,0.08); }
+    .motivo-num {
+      width: 36px; height: 36px;
+      border-radius: 10px;
+      background: var(--verde);
+      color: white;
+      font-size: 14px;
+      font-weight: 800;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .motivo h4 { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+    .motivo p { font-size: 13px; color: var(--cinza); line-height: 1.5; }
+
+    /* ── DEPOIMENTOS ── */
+    .sec-depoi {
+      background: var(--verde);
+      padding: 80px 48px;
+      color: white;
+    }
+    .sec-depoi-inner { max-width: 1100px; margin: 0 auto; }
+    .sec-depoi .sec-tag { color: var(--dourado); }
+    .sec-depoi .sec-titulo { color: white; }
+
+    /* CARROSSEL */
+    .carrossel-wrap { position: relative; margin-top: 48px; overflow: hidden; }
+    .carrossel-track { display: flex; gap: 16px; transition: transform 0.4s ease; }
+    .carrossel-slide {
+      flex: 0 0 calc(33.33% - 11px);
+      border-radius: 16px;
+    }
+    .google-card {
+      background: #202124;
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      height: 100%;
+      box-sizing: border-box;
+    }
+    .gc-header { display: flex; align-items: center; gap: 12px; }
+    .gc-avatar {
+      width: 42px; height: 42px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 17px; font-weight: 700; color: white;
+      flex-shrink: 0;
+    }
+    .gc-nome { font-size: 14px; font-weight: 700; color: white; }
+    .gc-info { font-size: 12px; color: #9aa0a6; }
+    .gc-estrelas { color: #fbbc04; font-size: 16px; letter-spacing: 1px; }
+    .gc-tempo { font-size: 12px; color: #9aa0a6; margin-top: -8px; }
+    .gc-texto { font-size: 14px; color: #e8eaed; line-height: 1.65; }
+    .carrossel-nav {
+      display: flex; align-items: center; justify-content: center;
+      gap: 12px; margin-top: 32px;
+    }
+    .carrossel-btn {
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.15);
+      border: 1.5px solid rgba(255,255,255,0.3);
+      color: white; font-size: 18px; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      transition: background 0.2s;
+    }
+    .carrossel-btn:hover { background: rgba(255,255,255,0.28); }
+    .carrossel-dots { display: flex; gap: 6px; }
+    .carrossel-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.3);
+      cursor: pointer; transition: background 0.2s;
+    }
+    .carrossel-dot.ativo { background: var(--dourado); }
+
+    /* ── CTA ── */
+    .sec-cta {
+      padding: 80px 48px;
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    .sec-cta h2 {
+      font-size: 40px;
+      font-weight: 900;
+      letter-spacing: -1px;
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+    .sec-cta h2 span { color: var(--verde); }
+    .sec-cta p { font-size: 16px; color: var(--cinza); margin-bottom: 36px; line-height: 1.6; }
+
+    /* ── LOCALIZAÇÃO ── */
+    .sec-local { background: var(--cinza-claro); padding: 80px 48px; }
+    .sec-local-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .info-box {
+      background: white;
+      border-radius: 20px;
+      padding: 28px;
+      margin-top: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      border: 1px solid var(--borda);
+    }
+    .info-linha { display: flex; align-items: flex-start; gap: 12px; font-size: 14px; color: var(--cinza); line-height: 1.5; }
+    .info-linha .ico { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+    .info-linha strong { color: var(--texto); display: block; }
+    .mapa { border-radius: 24px; overflow: hidden; height: 340px; box-shadow: 0 8px 32px rgba(0,0,0,0.1); }
+
+    /* ── FOOTER ── */
+    footer {
+      border-top: 1px solid var(--borda);
+      padding: 32px 48px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .footer-logo { display: flex; align-items: center; gap: 10px; }
+    .footer-logo img { width: 36px; height: 36px; border-radius: 50%; }
+    .footer-texto { font-size: 13px; color: var(--cinza); }
+    .footer-texto strong { color: var(--texto); }
+
+    /* ── BOTÃO FLUTUANTE ── */
+    .wpp-float {
+      position: fixed;
+      bottom: 28px; right: 28px;
+      width: 58px; height: 58px;
+      background: #22C55E;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 6px 24px rgba(34,197,94,0.45);
+      text-decoration: none;
+      z-index: 999;
+      transition: all 0.2s;
+    }
+    .wpp-float:hover { transform: scale(1.1); }
+    .wpp-float svg { width: 28px; height: 28px; fill: white; }
+
+    /* ── RESPONSIVO ── */
+    @media (max-width: 900px) {
+      nav { padding: 14px 20px; }
+      .hero { padding: 48px 20px; }
+      .hero h1 { font-size: 36px; }
+      .avaliacao-bar { padding: 24px 20px; }
+      .aval-divider { display: none; }
+      .stats { padding: 24px 20px; }
+      .sec { padding: 56px 20px; }
+      .servicos-grid { grid-template-columns: 1fr 1fr; }
+      .sec-porque-inner { grid-template-columns: 1fr; gap: 32px; padding: 56px 20px; }
+      .sec-depoi { padding: 56px 20px; }
+      .carrossel-slide { flex: 0 0 100%; }
+      .sec-cta { padding: 56px 20px; }
+      .sec-local { padding: 56px 20px; }
+      .sec-local-inner { grid-template-columns: 1fr; gap: 32px; }
+      footer { padding: 24px 20px; flex-direction: column; text-align: center; }
+    }
+    @media (max-width: 480px) {
+      .hero h1 { font-size: 30px; }
+      .servicos-grid { grid-template-columns: 1fr; }
+      .hero-btns { flex-direction: column; width: 100%; }
+      .btn-wpp, .btn-ligar { width: 100%; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PH4TGZR8" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <!-- TOPO -->
+  <div class="topo">
+    <span class="topo-dot"></span>
+    Atendimento 24 horas — todos os dias, inclusive feriados
+  </div>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="nav-logo">
+      <img src="logo.png" alt="Animus Vet" />
+      <span class="nav-nome">Animus Vet</span>
+      <span class="nav-badge">Hospital Veterinário</span>
+    </a>
+    <a href="https://wa.me/5511939263706?text=Ol%C3%A1%2C%20encontrei%20voc%C3%AAs%20pelo%20Google%20e%20gostaria%20de%20atendimento.%20%5BN%C3%A3o%20apague%20esta%20mensagem%20para%20atendimento%20imediato%5D" class="nav-btn">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Falar agora
+    </a>
+  </nav>
+
+  <!-- HERO -->
+  <div style="background: var(--branco);">
+    <div class="hero">
+      <img src="logo.png" alt="Animus Vet" class="hero-logo" />
+      <h1>Hospital Veterinário <span>24H</span><br>em Santo André</h1>
+      <p class="hero-sub">O melhor cuidado para o seu pet.</p>
+      <div class="hero-btns">
+        <a href="https://wa.me/5511939263706?text=Ol%C3%A1%2C%20encontrei%20voc%C3%AAs%20pelo%20Google%20e%20gostaria%20de%20atendimento.%20%5BN%C3%A3o%20apague%20esta%20mensagem%20para%20atendimento%20imediato%5D" class="btn-wpp">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Falar no WhatsApp
+        </a>
+        <a href="tel:5511939263706" class="btn-ligar">
+          <svg viewBox="0 0 24 24" style="width:20px;height:20px;fill:none;stroke:white;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.01 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          Ligar agora
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- AVALIAÇÃO DESTAQUE -->
+  <div class="avaliacao-bar">
+    <div class="avaliacao-bar-inner">
+      <div class="aval-item">
+        <div class="aval-num">5.0</div>
+        <div class="aval-estrelas">★★★★★</div>
+        <div class="aval-label">Nota no Google</div>
+      </div>
+      <div class="aval-divider"></div>
+      <div class="aval-item">
+        <div class="aval-num">474</div>
+        <div class="aval-label">Avaliações verificadas</div>
+      </div>
+      <div class="aval-divider"></div>
+      <div class="aval-item">
+        <div class="aval-num">24h</div>
+        <div class="aval-label">Todos os dias</div>
+      </div>
+      <div class="aval-divider"></div>
+      <div class="aval-item">
+        <div class="aval-num">#1</div>
+        <div class="aval-label">Referência em Santo André</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DEPOIMENTOS -->
+  <div class="sec-depoi">
+    <div class="sec-depoi-inner">
+      <span class="sec-tag">Avaliações reais</span>
+      <h2 class="sec-titulo">Somos <span style="color:var(--dourado);">5 Estrelas</span> no Google!</h2>
+      <div class="carrossel-wrap">
+        <div class="carrossel-track" id="carrosselTrack">
+          <div class="carrossel-slide">
+            <img src="1.webp" alt="Avaliação no Google" style="width:100%;border-radius:16px;display:block;" loading="lazy" />
+          </div>
+          <div class="carrossel-slide">
+            <img src="2.webp" alt="Avaliação no Google" style="width:100%;border-radius:16px;display:block;" loading="lazy" />
+          </div>
+          <div class="carrossel-slide">
+            <img src="3.webp" alt="Avaliação no Google" style="width:100%;border-radius:16px;display:block;" loading="lazy" />
+          </div>
+          <div class="carrossel-slide">
+            <img src="4.webp" alt="Avaliação no Google" style="width:100%;border-radius:16px;display:block;" loading="lazy" />
+          </div>
+          <div class="carrossel-slide">
+            <img src="5.webp" alt="Avaliação no Google" style="width:100%;border-radius:16px;display:block;" loading="lazy" />
+          </div>
+        </div>
+        <div class="carrossel-nav">
+          <button class="carrossel-btn" onclick="moverCarrossel(-1)">&#8592;</button>
+          <div class="carrossel-dots">
+            <div class="carrossel-dot ativo" onclick="irParaSlide(0)"></div>
+            <div class="carrossel-dot" onclick="irParaSlide(1)"></div>
+            <div class="carrossel-dot" onclick="irParaSlide(2)"></div>
+            <div class="carrossel-dot" onclick="irParaSlide(3)"></div>
+            <div class="carrossel-dot" onclick="irParaSlide(4)"></div>
+          </div>
+          <button class="carrossel-btn" onclick="moverCarrossel(1)">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVIÇOS -->
+  <div class="sec">
+    <span class="sec-tag">O que oferecemos</span>
+    <h2 class="sec-titulo">Estrutura completa para <span>cuidar do seu pet</span></h2>
+    <p class="sec-sub">Do atendimento de rotina à emergência — temos tudo que seu companheiro precisa em um só lugar.</p>
+    <div class="servicos-grid">
+      <div class="servico-card">
+        <div class="servico-icone"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+        <h3>Consultas especializadas</h3>
+        <p>Veterinários experientes para cuidar da saúde do seu pet com diagnóstico preciso.</p>
+      </div>
+      <div class="servico-card">
+        <div class="servico-icone"><svg viewBox="0 0 24 24"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2v-4M9 21H5a2 2 0 01-2-2v-4m0 0h18"/></svg></div>
+        <h3>Exames laboratoriais e imagem</h3>
+        <p>Diagnósticos rápidos com tecnologia moderna — raio-X, ultrassom e análises clínicas.</p>
+      </div>
+      <div class="servico-card">
+        <div class="servico-icone"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <h3>Internação monitorada</h3>
+        <p>Seu pet acompanhado 24h com equipe dedicada e monitoramento constante.</p>
+      </div>
+      <div class="servico-card">
+        <div class="servico-icone"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>Cirurgias eletivas e emergenciais</h3>
+        <p>Centro cirúrgico completo com equipamentos de última geração.</p>
+      </div>
+      <div class="servico-card">
+        <div class="servico-icone"><svg viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0016.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 002 8.5c0 2.3 1.5 4.05 3 5.5l7 7 7-7z"/></svg></div>
+        <h3>Atendimento de emergência</h3>
+        <p>Pronto-atendimento 24h para casos urgentes. Sem hora marcada.</p>
+      </div>
+      <div class="servico-card">
+        <div class="servico-icone"><svg viewBox="0 0 24 24"><path d="M4.5 6.375a4.125 4.125 0 118.25 0 4.125 4.125 0 01-8.25 0zM14.25 8.625a3.375 3.375 0 116.75 0 3.375 3.375 0 01-6.75 0zM1.5 19.125a7.125 7.125 0 0114.25 0v.003l-.001.119a.75.75 0 01-.363.63 13.067 13.067 0 01-6.761 1.873c-2.472 0-4.786-.684-6.76-1.873a.75.75 0 01-.364-.63l-.001-.122zM17.25 19.128l-.001.144a2.25 2.25 0 01-.233.96 10.088 10.088 0 005.06-1.01.75.75 0 00.42-.643 4.875 4.875 0 00-6.957-4.611 8.586 8.586 0 011.71 5.157v.003z"/></svg></div>
+        <h3>Farmácia veterinária 24h</h3>
+        <p>Medicamentos e produtos disponíveis a qualquer hora para o seu pet.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- POR QUE -->
+  <div class="sec-porque">
+    <div class="sec-porque-inner">
+      <div>
+        <span class="sec-tag">Por que a Animus Vet?</span>
+        <h2 class="sec-titulo" style="font-size:32px;">Cuidado que vai além.<br/><span>Resultado que você vê.</span></h2>
+        <p class="sec-sub" style="margin-bottom:0;">Somos referência em Santo André porque tratamos cada pet como único — com dedicação, tecnologia e muito carinho.</p>
+      </div>
+      <div class="motivos">
+        <div class="motivo">
+          <div class="motivo-num">01</div>
+          <div><h4>5.0 no Google · 474 avaliações</h4><p>A nota máxima reflete o cuidado que oferecemos a cada tutor e seu pet.</p></div>
+        </div>
+        <div class="motivo">
+          <div class="motivo-num">02</div>
+          <div><h4>Plantão 24h todos os dias</h4><p>Emergência não avisa hora. Estamos prontos quando você mais precisar.</p></div>
+        </div>
+        <div class="motivo">
+          <div class="motivo-num">03</div>
+          <div><h4>Estrutura hospitalar completa</h4><p>Centro cirúrgico, internação, exames e farmácia — tudo no mesmo lugar.</p></div>
+        </div>
+        <div class="motivo">
+          <div class="motivo-num">04</div>
+          <div><h4>Referência regional em Santo André</h4><p>Reconhecidos como o hospital veterinário de maior confiança da região.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="sec-cta">
+    <h2>A saúde do seu pet <span>não pode esperar.</span></h2>
+    <p>Entre em contato agora e receba atendimento imediato da nossa equipe especializada.</p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+      <a href="https://wa.me/5511939263706?text=Ol%C3%A1%2C%20encontrei%20voc%C3%AAs%20pelo%20Google%20e%20gostaria%20de%20atendimento.%20%5BN%C3%A3o%20apague%20esta%20mensagem%20para%20atendimento%20imediato%5D" class="btn-wpp">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Falar no WhatsApp
+      </a>
+      <a href="tel:5511939263706" class="btn-ligar">
+        <svg viewBox="0 0 24 24" style="width:20px;height:20px;fill:none;stroke:white;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.01 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        Ligar agora
+      </a>
+    </div>
+  </div>
+
+  <!-- LOCALIZAÇÃO -->
+  <div class="sec-local">
+    <div class="sec-local-inner">
+      <div>
+        <span class="sec-tag">Onde estamos</span>
+        <h2 class="sec-titulo" style="font-size:32px;">Localização <span>privilegiada</span><br/>em Santo André</h2>
+        <div class="info-box">
+          <div class="info-linha">
+            <span class="ico">📍</span>
+            <div><strong>Endereço</strong>Rua Araguaia, 376 – Santo André – SP</div>
+          </div>
+          <div class="info-linha">
+            <span class="ico">🕐</span>
+            <div><strong>Horário</strong>24 horas · 7 dias por semana · Feriados inclusos</div>
+          </div>
+        </div>
+        <a href="https://wa.me/5511939263706?text=Ol%C3%A1%2C%20encontrei%20voc%C3%AAs%20pelo%20Google%20e%20gostaria%20de%20atendimento.%20%5BN%C3%A3o%20apague%20esta%20mensagem%20para%20atendimento%20imediato%5D" class="btn-wpp" style="margin-top:24px;font-size:15px;padding:14px 28px;">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Falar agora
+        </a>
+      </div>
+      <div class="mapa" id="mapaWrap" style="cursor:pointer;" onclick="carregarMapa()">
+        <div id="mapaPlaceholder" style="width:100%;height:100%;background:#e2e8f0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;border-radius:24px;">
+          <span style="font-size:32px;">📍</span>
+          <span style="font-size:14px;font-weight:600;color:#475569;">Clique para ver no mapa</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">
+      <img src="logo.png" alt="Animus Vet" />
+      <span style="font-size:16px;font-weight:800;color:var(--verde);">Animus Vet</span>
+    </div>
+    <div class="footer-texto">
+      <strong>Hospital Veterinário Animus Vet</strong> · Rua Araguaia, 376 – Santo André – SP<br/>
+      Cuidado que você confia. 24 horas, todos os dias.
+    </div>
+    <a href="https://wa.me/5511939263706?text=Ol%C3%A1%2C%20encontrei%20voc%C3%AAs%20pelo%20Google%20e%20gostaria%20de%20atendimento.%20%5BN%C3%A3o%20apague%20esta%20mensagem%20para%20atendimento%20imediato%5D" class="nav-btn">Falar no WhatsApp</a>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE -->
+  <a href="https://wa.me/5511939263706?text=Ol%C3%A1%2C%20encontrei%20voc%C3%AAs%20pelo%20Google%20e%20gostaria%20de%20atendimento.%20%5BN%C3%A3o%20apague%20esta%20mensagem%20para%20atendimento%20imediato%5D" class="wpp-float" title="WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script>
+    function carregarMapa() {
+      var wrap = document.getElementById('mapaWrap');
+      var placeholder = document.getElementById('mapaPlaceholder');
+      if (placeholder) placeholder.remove();
+      wrap.onclick = null; wrap.style.cursor = 'default';
+      var iframe = document.createElement('iframe');
+      iframe.src = 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3654.8748072933217!2d-46.519387800000004!3d-23.644654099999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce434cce8136fd%3A0x2d3e1952ca44deb6!2sAnimus%20Vet%20-%20Cl%C3%ADnica%20e%20Hospital%20Veterin%C3%A1rio%2024%20horas!5e0!3m2!1spt-BR!2sbr!4v1784837640398!5m2!1spt-BR!2sbr';
+      iframe.allowFullscreen = true;
+      iframe.referrerPolicy = 'no-referrer-when-downgrade';
+      iframe.style.cssText = 'width:100%;height:100%;border:none;';
+      wrap.appendChild(iframe);
+    }
+
+    var slideAtual = 0;
+    var totalSlides = document.querySelectorAll('.carrossel-slide').length;
+    function atualizarCarrossel() {
+      var track = document.getElementById('carrosselTrack');
+      var slideW = track.querySelector('.carrossel-slide').offsetWidth + 16;
+      track.style.transform = 'translateX(-' + (slideAtual * slideW) + 'px)';
+      document.querySelectorAll('.carrossel-dot').forEach(function(d, i) {
+        d.classList.toggle('ativo', i === slideAtual);
+      });
+    }
+    function moverCarrossel(dir) {
+      slideAtual = (slideAtual + dir + totalSlides) % totalSlides;
+      atualizarCarrossel();
+    }
+    function irParaSlide(i) { slideAtual = i; atualizarCarrossel(); }
+    var startX = 0;
+    var track = document.getElementById('carrosselTrack');
+    track.addEventListener('touchstart', function(e) { startX = e.touches[0].clientX; });
+    track.addEventListener('touchend', function(e) {
+      var diff = startX - e.changedTouches[0].clientX;
+      if (Math.abs(diff) > 40) moverCarrossel(diff > 0 ? 1 : -1);
+    });
+  </script>
+
+</body>
+</html>
